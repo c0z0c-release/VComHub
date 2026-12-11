@@ -1,10 +1,10 @@
 {
     "bomFormat":  "CycloneDX",
     "specVersion":  "1.5",
-    "serialNumber":  "urn:uuid:f3ca0ac4-7e3f-441e-a4b1-8d7bbf04974f",
+    "serialNumber":  "urn:uuid:c2f95e46-acc7-4d10-b103-bcc891c5b82d",
     "version":  1,
     "metadata":  {
-                     "timestamp":  "2026-12-02T09:53:02Z",
+                     "timestamp":  "2026-12-10T11:31:40Z",
                      "tools":  {
                                    "components":  [
                                                       {
@@ -15,7 +15,7 @@
                                                       {
                                                           "type":  "application",
                                                           "name":  "Microsoft C/C++ compiler (MSVC)",
-                                                          "version":  "14.51.36231",
+                                                          "version":  "14.52.37025",
                                                           "author":  "Microsoft Corporation"
                                                       },
                                                       {
@@ -30,7 +30,7 @@
                                        "bom-ref":  "vcomhub",
                                        "type":  "application",
                                        "name":  "VComHub",
-                                       "version":  "0.8.7.45",
+                                       "version":  "0.8.8.50",
                                        "description":  "Shares one physical COM port with several virtual COM ports (Windows tray application with embedded driver package)",
                                        "supplier":  {
                                                         "name":  "c0z0c",
@@ -43,25 +43,25 @@
                                        "hashes":  [
                                                       {
                                                           "alg":  "SHA-256",
-                                                          "content":  "a51f0d0994210e8d24617c78e0a51e3007f1b0ce75ae4e840c3bef442c7a1455"
+                                                          "content":  "8c5dfedd9ed8893885806c9aac76b1e0ae72f3cc9b9b36d0ac6ba288bb999499"
                                                       },
                                                       {
                                                           "alg":  "SHA-512",
-                                                          "content":  "7b94c59fdc683452da42d3b56fd4be2e121619e55ad4adcd103f48d4c243c0cfad3535549649abc2064866b8e5ae14d2f153319e2e92caceb8832b9d6aa2eb8d"
+                                                          "content":  "9e3de98aab6fbc9af3612a90f14dc34f418974f74c3aa921e3ad60ac54f69b5156a86163494ea80a67813917e66cb2ac16cf9a499175651b2d79e5c18b1fdf09"
                                                       }
                                                   ],
                                        "properties":  [
                                                           {
                                                               "name":  "file:name",
-                                                              "value":  "vcomhub-0.8.7.45.exe"
+                                                              "value":  "vcomhub-0.8.8.50.exe"
                                                           },
                                                           {
                                                               "name":  "source:commit",
-                                                              "value":  "9b495e4d38a5b4aa413cf643935cfc5299cb1401"
+                                                              "value":  "0793b6f40369890a8d3a8d41d0d9389213983d11"
                                                           },
                                                           {
                                                               "name":  "source:uncommittedChanges",
-                                                              "value":  "false"
+                                                              "value":  "true"
                                                           },
                                                           {
                                                               "name":  "build:configuration",
@@ -84,17 +84,17 @@
                            "hashes":  [
                                           {
                                               "alg":  "SHA-256",
-                                              "content":  "d9f5982eb35e01699b215031bcb4a7fa4b6e4c26ef05f687f6abdbe2b0e50ec9"
+                                              "content":  "d9c8e18e81367345a68c847b6a29f2c4af557398eeec803ccc04150561ab816d"
                                           },
                                           {
                                               "alg":  "SHA-512",
-                                              "content":  "7c68446742dcca96d044124243a7853585c045c8304c3d1cb72101acb5d693b1a31df9081e2e86451a0c1be94d6b3d9877bcab1e94b5515ac2c49a019b9248ab"
+                                              "content":  "806d6ab03221597ed723ff34acec2a0ca37076f88975bc8a29fa2430a3efb9866c9c4344ff56a379237bb84c6ff060c2e1ef7ff726368cf4cee2ddbd810abc3c"
                                           }
                                       ],
                            "supplier":  {
                                             "name":  "c0z0c"
                                         },
-                           "version":  "0.8.7.45"
+                           "version":  "0.8.8.50"
                        },
                        {
                            "bom-ref":  "driver-inf",
@@ -105,11 +105,11 @@
                            "hashes":  [
                                           {
                                               "alg":  "SHA-256",
-                                              "content":  "d4fb6c2ca3eb267d421dadd1503eef5501a277ea83ea141a14e7256e6ae71bbc"
+                                              "content":  "718d4887278911e5bae328fb214ddb0ee8d92230abe103650def659525d3da99"
                                           },
                                           {
                                               "alg":  "SHA-512",
-                                              "content":  "8fec7e2f2233ce5f88f2cc193c78ffd58ca7dc9a18a93bc1145e4fddcfe3d31f3f7a427a0cd4f6e10ba22a6d1d44330203528916ff51be185987b83367b34060"
+                                              "content":  "ac84816d3fdc5bedaf133069715323a6ec52e41df2d401eeb8ecd394ebe97a60d4a784b445c26b22abef4d4fd3578345db131464ef8f31af584312c73f1b748f"
                                           }
                                       ],
                            "supplier":  {
@@ -125,11 +125,11 @@
                            "hashes":  [
                                           {
                                               "alg":  "SHA-256",
-                                              "content":  "ef351c9de16a29d11caa60e4364282d90cc28f053b51993a7093dd0347ec2ff8"
+                                              "content":  "483d4c91f30c639291e12913f93b9ae2c8c3b44fa5b34709c4fb1666de47c570"
                                           },
                                           {
                                               "alg":  "SHA-512",
-                                              "content":  "594f2b9031ffa43f2d035594cd28e9dfcb8dff8c81ae77c1603db2177985266d81d4b75b4925332f6ab673880e786127523f13563bbf79205b253d294af5891c"
+                                              "content":  "72f889276124a426ae28db2e20c2f086eeea5bfde218424c393978f04c0d7f2c5b35540c53e5b0ceb3a0675e4892e0a8d01ce714ea5e31c106f34d825648de29"
                                           }
                                       ],
                            "supplier":  {
@@ -180,11 +180,11 @@
                            "hashes":  [
                                           {
                                               "alg":  "SHA-256",
-                                              "content":  "fea115895bb84db596528f02a04790fbe71c8631d8273958c59b7a3357bfe85e"
+                                              "content":  "a324bc71a2084930233ee410ac29561879ed95b33c2712d5d116f1322f1c312e"
                                           },
                                           {
                                               "alg":  "SHA-512",
-                                              "content":  "92f45b5da60305a645e71d5c3d727181e1d065870148503025a9169443927a4333d8558fd824a598b26c66eccec0a89bc13807ba3ae2751f4487159f2d5209b3"
+                                              "content":  "34e3cdbc2281eccf6abbd4e301d4fa18aae86b0ca9f86c3a16961aa3bfb3e71af5c0b24efcc7ae9d5b9178dc1a4d951c1d16600ea8d84f87cfe04d9bb545dbef"
                                           }
                                       ],
                            "supplier":  {
@@ -350,7 +350,7 @@
                            "supplier":  {
                                             "name":  "Microsoft Corporation"
                                         },
-                           "version":  "14.51.36231"
+                           "version":  "14.52.37025"
                        }
                    ],
     "dependencies":  [

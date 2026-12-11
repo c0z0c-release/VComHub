@@ -329,12 +329,23 @@ Release builds put `vcomhub-<version>.exe` and its `.sbom.json` in the `release`
 
 ## Version history
 
-Version numbers follow major.minor.patch.build, where the build number is the source commit count. Releases up to 0.7.33 used major.minor.build. Newest first. Builds that were not published (0.6.12 – 0.6.17, 0.7.30, 0.7.32) are included in the next published release.
+Version numbers follow major.minor.patch.build, where the build number is the source commit count. Releases up to 0.7.33 used major.minor.build. Newest first. Builds that were not published (0.6.12 – 0.6.17, 0.7.30, 0.7.32, 0.8.7.45 – 0.8.7.48) are included in the next published release.
 
-### 0.8.7.45 (2026-12-02)
+### 0.8.9.51 (2026-12-11)
 
-- **Setup saves changes immediately.** There are no Save, Apply or Cancel buttons any more: every change is written to the settings file as soon as it is made, and a running relay follows it without asking. Closing the window needs no confirmation. If a change cannot be saved, the setting returns to its previous value and the reason is shown.
-- **Virtual COM still in use.** When a virtual COM cannot be removed or changed because a program is using it, the program keeps trying in the background and tells you when the change is finished.
+- **Better diagnostics for long runs.** The log now summarizes traffic every 10 seconds for each physical COM and each open virtual COM, and records errors reported by the serial driver. This shows when, and in which layer (hub, serial driver, device, program), processing started to differ. Relay behavior is unchanged.
+
+### 0.8.8.50 (2026-12-10)
+
+- **Receive path reworked.** Received data is passed on as soon as it arrives, and a slow or stalled virtual COM can no longer hold up reading from the physical COM.
+
+### 0.8.7.49 (2026-12-10)
+
+Includes the unpublished builds 0.8.7.45 – 0.8.7.48.
+
+- **Remote diagnostics.** The state of the running program can be read (read-only) from outside, even when its tray window is busy. A snapshot of the state is also saved automatically before Stop, Exit and a rebuild of the relay, so the evidence is not lost when you restart. The log records more events (never the data), including which program opened a virtual COM. The driver package is updated: reinstall the driver once to get that information.
+- **Setup saves changes immediately.** They reach the running relay with the Apply button (or the next Start/Restart), and the window tells you while saved changes are not applied yet. When a virtual COM is in use, the program keeps retrying in the background and tells you when the change is done.
+- **Adding a virtual COM while running** no longer disturbs the existing ones, and a slow driver can no longer stall the relay.
 
 ### 0.8.6.43 (2026-11-26)
 
@@ -345,11 +356,11 @@ Version numbers follow major.minor.patch.build, where the build number is the so
 - **Stabilization.**
 - **Clearer update errors.** When GitHub refuses an update check or download, the message now matches the cause (request limit reached with the time to retry, release not found, request refused, GitHub temporarily unavailable) instead of only showing the HTTP status.
 
-### 0.8.4 (2026-11-26)
+### 0.8.4.39 (2026-11-26)
 
 - **Tray menu no longer hidden.** The tray icon menu is shown on top of other topmost windows (such as the taskbar) and is kept inside the work area.
 
-### 0.8.3 (2026-11-26)
+### 0.8.3.38 (2026-11-26)
 
 - **Virtual COM reuse on Apply.** Unchanged mappings are no longer disconnected, and programs keep their virtual COM open even when a mapping changes. A virtual COM still in use no longer makes Apply fail.
 - Setup updates the physical COM list when a USB serial adapter is plugged in or removed.
@@ -746,12 +757,23 @@ Release 빌드는 `vcomhub-<버전>.exe` 와 `.sbom.json` 을 배포 저장소�
 
 ## 버전 기록
 
-버전은 major.minor.patch.build 형식이며, build 는 소스 저장소의 커밋 수입니다. 0.7.33 까지는 major.minor.build 형식이었습니다. 최신 버전이 위에 있습니다. 배포하지 않은 빌드(0.6.12 ~ 0.6.17, 0.7.30, 0.7.32)의 변경은 다음 배포 버전에 포함되어 있습니다.
+버전은 major.minor.patch.build 형식이며, build 는 소스 저장소의 커밋 수입니다. 0.7.33 까지는 major.minor.build 형식이었습니다. 최신 버전이 위에 있습니다. 배포하지 않은 빌드(0.6.12 ~ 0.6.17, 0.7.30, 0.7.32, 0.8.7.45 ~ 0.8.7.48)의 변경은 다음 배포 버전에 포함되어 있습니다.
 
-### 0.8.7.45 (2026-12-02)
+### 0.8.9.51 (2026-12-11)
 
-- **설정 창이 변경을 바로 저장합니다.** 저장·적용·취소 버튼이 없어지고, 바꾸는 즉시 설정 파일에 기록되며 실행 중인 중계에도 묻지 않고 반영됩니다. 창을 닫을 때 확인도 없습니다. 저장하지 못하면 설정이 이전 값으로 돌아가고 이유가 표시됩니다.
-- **사용 중인 가상 COM.** 프로그램이 쓰고 있어 가상 COM 을 지우거나 바꾸지 못하면, 백그라운드에서 계속 다시 시도하고 끝나면 알려 줍니다.
+- **장시간 사용 진단 강화.** 물리 COM 과 열린 가상 COM 별 통신 현황을 10초마다 로그에 요약하고, 시리얼 드라이버가 알려 주는 오류도 기록합니다. 언제부터 어느 계층(허브, 시리얼 드라이버, 장치, 프로그램)에서 처리가 달라졌는지 가릴 수 있습니다. 중계 동작은 바뀌지 않습니다.
+
+### 0.8.8.50 (2026-12-10)
+
+- **수신 경로 정리.** 받은 데이터를 도착 즉시 넘기고, 느리거나 멈춘 가상 COM 이 물리 COM 읽기를 붙잡지 못합니다.
+
+### 0.8.7.49 (2026-12-10)
+
+배포하지 않은 0.8.7.45 ~ 0.8.7.48 빌드의 변경을 포함합니다.
+
+- **원격 진단.** 실행 중인 프로그램의 상태를 밖에서 읽기 전용으로 볼 수 있으며, 트레이 창이 바빠도 응답합니다. 중지, 종료, 중계를 다시 만들기 직전에는 상태를 자동으로 저장해 두어 재시작해도 증거가 사라지지 않습니다. 로그에는 더 많은 사건(데이터 내용 제외)이 남고, 가상 COM 을 연 프로그램도 기록됩니다. 드라이버 패키지가 갱신되었으니 이 정보를 보려면 드라이버를 한 번 다시 설치하세요.
+- **설정 창이 변경을 바로 저장합니다.** 실행 중인 중계에는 적용 버튼(또는 다음 시작/다시 시작)으로 반영되며, 저장했지만 아직 적용하지 않은 동안은 창에 알려 줍니다. 가상 COM 이 사용 중이면 백그라운드에서 계속 다시 시도하고 끝나면 알려 줍니다.
+- **실행 중 가상 COM 추가** 가 기존 가상 COM 을 건드리지 않고, 느린 드라이버가 중계를 멈추지 못합니다.
 
 ### 0.8.6.43 (2026-11-26)
 
@@ -762,11 +784,11 @@ Release 빌드는 `vcomhub-<버전>.exe` 와 `.sbom.json` 을 배포 저장소�
 - **안정화.**
 - **업데이트 오류 안내 개선.** GitHub가 업데이트 확인이나 다운로드를 거절하면 HTTP 상태만 보이지 않고 원인(요청 횟수 제한과 다시 시도할 시각, 릴리스를 찾을 수 없음, 요청 거절, GitHub 일시 장애)에 맞는 안내를 보입니다.
 
-### 0.8.4 (2026-11-26)
+### 0.8.4.39 (2026-11-26)
 
 - **트레이 메뉴 가림 수정.** 트레이 아이콘 메뉴를 작업 표시줄 등 다른 최상위(topmost) 창 위에 표시하고, 작업 영역 안에 놓이도록 했습니다.
 
-### 0.8.3 (2026-11-26)
+### 0.8.3.38 (2026-11-26)
 
 - **적용 시 가상 COM 재활용.** 바뀌지 않은 매핑은 끊지 않고, 매핑이 바뀌어도 프로그램은 가상 COM 을 연 채로 유지합니다. 사용 중인 가상 COM 이 있어도 적용이 실패하지 않습니다.
 - Setup 에서 USB 시리얼을 꽂거나 뽑으면 물리 COM 목록이 갱신됩니다.
