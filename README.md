@@ -331,6 +331,11 @@ Release builds put `vcomhub-<version>.exe` and its `.sbom.json` in the `release`
 
 Version numbers follow major.minor.patch.build, where the build number is the source commit count. Releases up to 0.7.33 used major.minor.build. Newest first. Builds that were not published (0.6.12 – 0.6.17, 0.7.30, 0.7.32, 0.8.7.45 – 0.8.7.48) are included in the next published release.
 
+### 0.8.10.52 (2026-12-14)
+
+- **I/O stabilization.** Only one operation at a time is sent to the physical COM, and unnecessary status queries are reduced. This prevents some USB-serial drivers from stalling when several virtual COMs share one physical COM.
+- **Better diagnostics.** The diagnostic information shows the control calls sent to the physical COM. Data relay is unchanged.
+
 ### 0.8.9.51 (2026-12-11)
 
 - **Better diagnostics for long runs.** The log now summarizes traffic every 10 seconds for each physical COM and each open virtual COM, and records errors reported by the serial driver. This shows when, and in which layer (hub, serial driver, device, program), processing started to differ. Relay behavior is unchanged.
@@ -758,6 +763,11 @@ Release 빌드는 `vcomhub-<버전>.exe` 와 `.sbom.json` 을 배포 저장소�
 ## 버전 기록
 
 버전은 major.minor.patch.build 형식이며, build 는 소스 저장소의 커밋 수입니다. 0.7.33 까지는 major.minor.build 형식이었습니다. 최신 버전이 위에 있습니다. 배포하지 않은 빌드(0.6.12 ~ 0.6.17, 0.7.30, 0.7.32, 0.8.7.45 ~ 0.8.7.48)의 변경은 다음 배포 버전에 포함되어 있습니다.
+
+### 0.8.10.52 (2026-12-14)
+
+- **입출력 안정화.** 물리 COM 에는 한 번에 한 가지 동작만 전달하고, 불필요한 상태 조회를 줄였습니다. 여러 가상 COM 이 하나의 물리 COM 을 공유할 때 일부 USB 시리얼 드라이버가 멈추는 문제를 방지합니다.
+- **진단 강화.** 물리 COM 으로 전달한 제어 호출을 진단 정보에서 확인할 수 있습니다. 데이터 중계 방식은 변경되지 않습니다.
 
 ### 0.8.9.51 (2026-12-11)
 

@@ -1,0 +1,383 @@
+{
+    "bomFormat":  "CycloneDX",
+    "specVersion":  "1.5",
+    "serialNumber":  "urn:uuid:3e934c86-6e32-4561-86d9-da974dd57061",
+    "version":  1,
+    "metadata":  {
+                     "timestamp":  "2026-12-14T11:03:18Z",
+                     "tools":  {
+                                   "components":  [
+                                                      {
+                                                          "type":  "application",
+                                                          "name":  "make_sbom.ps1",
+                                                          "author":  "c0z0c"
+                                                      },
+                                                      {
+                                                          "type":  "application",
+                                                          "name":  "Microsoft C/C++ compiler (MSVC)",
+                                                          "version":  "14.52.37025",
+                                                          "author":  "Microsoft Corporation"
+                                                      },
+                                                      {
+                                                          "type":  "application",
+                                                          "name":  "Windows SDK",
+                                                          "version":  "10.0.28000.0",
+                                                          "author":  "Microsoft Corporation"
+                                                      }
+                                                  ]
+                               },
+                     "component":  {
+                                       "bom-ref":  "vcomhub",
+                                       "type":  "application",
+                                       "name":  "VComHub",
+                                       "version":  "0.8.10.52",
+                                       "description":  "Shares one physical COM port with several virtual COM ports (Windows tray application with embedded driver package)",
+                                       "supplier":  {
+                                                        "name":  "c0z0c",
+                                                        "contact":  [
+                                                                        {
+                                                                            "email":  "c0z0c@hotmail.com"
+                                                                        }
+                                                                    ]
+                                                    },
+                                       "hashes":  [
+                                                      {
+                                                          "alg":  "SHA-256",
+                                                          "content":  "fac17100dc876438170079ce4805a1cd31e90586b49593469750182fa8ad723f"
+                                                      },
+                                                      {
+                                                          "alg":  "SHA-512",
+                                                          "content":  "6ca5b1b39dfe546a3efda3355a722798cfd8371af06153567b2fc399537ebdd72633480451dc9c24b7df884bef79d5102f0db4ee883ffb8fd45dbb48999dc2a3"
+                                                      }
+                                                  ],
+                                       "properties":  [
+                                                          {
+                                                              "name":  "file:name",
+                                                              "value":  "vcomhub-0.8.10.52.exe"
+                                                          },
+                                                          {
+                                                              "name":  "source:commit",
+                                                              "value":  "28caace59488aeeb5658b7e990eef5e25e746a65"
+                                                          },
+                                                          {
+                                                              "name":  "source:uncommittedChanges",
+                                                              "value":  "false"
+                                                          },
+                                                          {
+                                                              "name":  "build:configuration",
+                                                              "value":  "Release"
+                                                          },
+                                                          {
+                                                              "name":  "thirdParty:libraries",
+                                                              "value":  "none (the Microsoft C/C++ runtime is linked statically; the exe imports only Windows system DLLs)"
+                                                          }
+                                                      ]
+                                   }
+                 },
+    "components":  [
+                       {
+                           "bom-ref":  "driver-dll",
+                           "type":  "library",
+                           "name":  "VComHub.dll",
+                           "description":  "VComHub UMDF 2 virtual COM port driver (embedded in vcomhub.exe)",
+                           "scope":  "required",
+                           "hashes":  [
+                                          {
+                                              "alg":  "SHA-256",
+                                              "content":  "e4978510555c163a74a9d8318a99c70dd852294586bcaf02dc99ded58236ea27"
+                                          },
+                                          {
+                                              "alg":  "SHA-512",
+                                              "content":  "96d8c99d13173336b29902babd3d0acdbce3eac910ec8d060584ed8cadbd2da6364fd55f0f0e85a5778cf2d76ed5ac8a904f6e3a5e4e643946af3d6d7994c03b"
+                                          }
+                                      ],
+                           "supplier":  {
+                                            "name":  "c0z0c"
+                                        },
+                           "version":  "0.8.10.52"
+                       },
+                       {
+                           "bom-ref":  "driver-inf",
+                           "type":  "file",
+                           "name":  "VComHub.inf",
+                           "description":  "Driver installation information (embedded in vcomhub.exe)",
+                           "scope":  "required",
+                           "hashes":  [
+                                          {
+                                              "alg":  "SHA-256",
+                                              "content":  "718d4887278911e5bae328fb214ddb0ee8d92230abe103650def659525d3da99"
+                                          },
+                                          {
+                                              "alg":  "SHA-512",
+                                              "content":  "ac84816d3fdc5bedaf133069715323a6ec52e41df2d401eeb8ecd394ebe97a60d4a784b445c26b22abef4d4fd3578345db131464ef8f31af584312c73f1b748f"
+                                          }
+                                      ],
+                           "supplier":  {
+                                            "name":  "c0z0c"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "driver-cat",
+                           "type":  "file",
+                           "name":  "vcomhub.cat",
+                           "description":  "Signed driver package catalog (embedded in vcomhub.exe)",
+                           "scope":  "required",
+                           "hashes":  [
+                                          {
+                                              "alg":  "SHA-256",
+                                              "content":  "2cc7cfac8f72a9d195d87a319bd8c4d904f7a5a405f32b2c09b8e60133bfab98"
+                                          },
+                                          {
+                                              "alg":  "SHA-512",
+                                              "content":  "a450ddf28aba8b88ef1a12865ef2f7282d4dafd5ec1926e196f32eb6ea3a782cd70445577aba807d604c9593728276dc45a95cdb8a4b5f1e69f7c2144dc01afb"
+                                          }
+                                      ],
+                           "supplier":  {
+                                            "name":  "c0z0c"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "signing-certificate",
+                           "type":  "file",
+                           "name":  "VComHub.cer",
+                           "description":  "Self-signed certificate that signs the driver package; Install driver registers it in the Trusted Root and Trusted Publishers stores (embedded in vcomhub.exe)",
+                           "scope":  "required",
+                           "hashes":  [
+                                          {
+                                              "alg":  "SHA-256",
+                                              "content":  "15743837ea710c2a18b32038d9c753826d24fb59e4de8e8eb206706117f331ca"
+                                          },
+                                          {
+                                              "alg":  "SHA-512",
+                                              "content":  "0fa4a14463ff43da669268257d7d5a67473f25222981ca770ef66fe0d5b422e9b1afc4fc3e323fcb71050133a2c6284a6afa62fa66a26edd6b039904e3ebcd0a"
+                                          }
+                                      ],
+                           "properties":  [
+                                              {
+                                                  "name":  "certificate:subject",
+                                                  "value":  "CN=VComHub Driver Signing, O=c0z0c, C=KR, E=c0z0c@hotmail.com"
+                                              },
+                                              {
+                                                  "name":  "certificate:thumbprint",
+                                                  "value":  "82B7C00C277D764F75EE49705EC8C72D51F208E0"
+                                              },
+                                              {
+                                                  "name":  "certificate:notBefore",
+                                                  "value":  "2026-10-08T00:23:44Z"
+                                              },
+                                              {
+                                                  "name":  "certificate:notAfter",
+                                                  "value":  "2036-10-08T00:33:44Z"
+                                              }
+                                          ]
+                       },
+                       {
+                           "bom-ref":  "resource-language",
+                           "type":  "data",
+                           "name":  "VComHub_len.json",
+                           "description":  "Default translations (en, kr); written next to the exe on first run",
+                           "scope":  "required",
+                           "hashes":  [
+                                          {
+                                              "alg":  "SHA-256",
+                                              "content":  "7ba9d504488235bdb0f2fdf16a626193aaa4d7bb1186c3cb6b0146cf74fd967e"
+                                          },
+                                          {
+                                              "alg":  "SHA-512",
+                                              "content":  "510aaa4feafd0a0aa091d0f002e1dcd47e992ce5226d57b63c8a5e008171cef2a14d38a601f43ba1df767dc3ab139836218e25c4bd44a384e14142241cc3c356"
+                                          }
+                                      ],
+                           "supplier":  {
+                                            "name":  "c0z0c"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "resource-icon",
+                           "type":  "data",
+                           "name":  "vcomhub.ico",
+                           "description":  "Application icon",
+                           "scope":  "required",
+                           "hashes":  [
+                                          {
+                                              "alg":  "SHA-256",
+                                              "content":  "be4eb3046b00174b8314ad9113416920be0e885e06c7da7ca1b46019534bf6dd"
+                                          },
+                                          {
+                                              "alg":  "SHA-512",
+                                              "content":  "0a5fd6d574a28a6fe8f13857dd68f420b2905317a5dffae3f35ed5f3b6571d42fd43dc1157c6ca6b2e2f0332d3b173c4204f23670a3b9dac9068d490da2f1e52"
+                                          }
+                                      ],
+                           "supplier":  {
+                                            "name":  "c0z0c"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "dll-advapi32.dll",
+                           "type":  "library",
+                           "name":  "advapi32.dll",
+                           "description":  "Windows system library (part of the operating system; not redistributed with vcomhub.exe)",
+                           "scope":  "required",
+                           "supplier":  {
+                                            "name":  "Microsoft Corporation"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "dll-comctl32.dll",
+                           "type":  "library",
+                           "name":  "comctl32.dll",
+                           "description":  "Windows system library (part of the operating system; not redistributed with vcomhub.exe)",
+                           "scope":  "required",
+                           "supplier":  {
+                                            "name":  "Microsoft Corporation"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "dll-crypt32.dll",
+                           "type":  "library",
+                           "name":  "crypt32.dll",
+                           "description":  "Windows system library (part of the operating system; not redistributed with vcomhub.exe)",
+                           "scope":  "required",
+                           "supplier":  {
+                                            "name":  "Microsoft Corporation"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "dll-gdi32.dll",
+                           "type":  "library",
+                           "name":  "gdi32.dll",
+                           "description":  "Windows system library (part of the operating system; not redistributed with vcomhub.exe)",
+                           "scope":  "required",
+                           "supplier":  {
+                                            "name":  "Microsoft Corporation"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "dll-kernel32.dll",
+                           "type":  "library",
+                           "name":  "kernel32.dll",
+                           "description":  "Windows system library (part of the operating system; not redistributed with vcomhub.exe)",
+                           "scope":  "required",
+                           "supplier":  {
+                                            "name":  "Microsoft Corporation"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "dll-newdev.dll",
+                           "type":  "library",
+                           "name":  "newdev.dll",
+                           "description":  "Windows system library (part of the operating system; not redistributed with vcomhub.exe)",
+                           "scope":  "required",
+                           "supplier":  {
+                                            "name":  "Microsoft Corporation"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "dll-ole32.dll",
+                           "type":  "library",
+                           "name":  "ole32.dll",
+                           "description":  "Windows system library (part of the operating system; not redistributed with vcomhub.exe)",
+                           "scope":  "required",
+                           "supplier":  {
+                                            "name":  "Microsoft Corporation"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "dll-oleaut32.dll",
+                           "type":  "library",
+                           "name":  "oleaut32.dll",
+                           "description":  "Windows system library (part of the operating system; not redistributed with vcomhub.exe)",
+                           "scope":  "required",
+                           "supplier":  {
+                                            "name":  "Microsoft Corporation"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "dll-setupapi.dll",
+                           "type":  "library",
+                           "name":  "setupapi.dll",
+                           "description":  "Windows system library (part of the operating system; not redistributed with vcomhub.exe)",
+                           "scope":  "required",
+                           "supplier":  {
+                                            "name":  "Microsoft Corporation"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "dll-shell32.dll",
+                           "type":  "library",
+                           "name":  "shell32.dll",
+                           "description":  "Windows system library (part of the operating system; not redistributed with vcomhub.exe)",
+                           "scope":  "required",
+                           "supplier":  {
+                                            "name":  "Microsoft Corporation"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "dll-user32.dll",
+                           "type":  "library",
+                           "name":  "user32.dll",
+                           "description":  "Windows system library (part of the operating system; not redistributed with vcomhub.exe)",
+                           "scope":  "required",
+                           "supplier":  {
+                                            "name":  "Microsoft Corporation"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "dll-winhttp.dll",
+                           "type":  "library",
+                           "name":  "winhttp.dll",
+                           "description":  "Windows system library (part of the operating system; not redistributed with vcomhub.exe)",
+                           "scope":  "required",
+                           "supplier":  {
+                                            "name":  "Microsoft Corporation"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "dll-ws2_32.dll",
+                           "type":  "library",
+                           "name":  "ws2_32.dll",
+                           "description":  "Windows system library (part of the operating system; not redistributed with vcomhub.exe)",
+                           "scope":  "required",
+                           "supplier":  {
+                                            "name":  "Microsoft Corporation"
+                                        }
+                       },
+                       {
+                           "bom-ref":  "msvc-static-runtime",
+                           "type":  "library",
+                           "name":  "Microsoft C/C++ runtime (static)",
+                           "description":  "MSVC C runtime, vcruntime and C++ standard library, linked into vcomhub.exe (/MT). No separate runtime installation is needed.",
+                           "scope":  "required",
+                           "supplier":  {
+                                            "name":  "Microsoft Corporation"
+                                        },
+                           "version":  "14.52.37025"
+                       }
+                   ],
+    "dependencies":  [
+                         {
+                             "ref":  "vcomhub",
+                             "dependsOn":  [
+                                               "driver-dll",
+                                               "driver-inf",
+                                               "driver-cat",
+                                               "signing-certificate",
+                                               "resource-language",
+                                               "resource-icon",
+                                               "dll-advapi32.dll",
+                                               "dll-comctl32.dll",
+                                               "dll-crypt32.dll",
+                                               "dll-gdi32.dll",
+                                               "dll-kernel32.dll",
+                                               "dll-newdev.dll",
+                                               "dll-ole32.dll",
+                                               "dll-oleaut32.dll",
+                                               "dll-setupapi.dll",
+                                               "dll-shell32.dll",
+                                               "dll-user32.dll",
+                                               "dll-winhttp.dll",
+                                               "dll-ws2_32.dll",
+                                               "msvc-static-runtime"
+                                           ]
+                         }
+                     ]
+}
